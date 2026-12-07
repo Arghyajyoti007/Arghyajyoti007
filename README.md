@@ -2,7 +2,7 @@
         
 ### Data Analyst | SQL • Power BI • Python • Excel • Microsoft Fabric
 
-Data Analyst with **2.5+ years of professional experience at HCL Technologies**, focused on transforming enterprise data into actionable business insights.
+Data Analyst with **3 years of professional experience at HCL Technologies**, focused on transforming enterprise data into actionable business insights.
 
 I work across **SQL, Python, Power BI, Excel, and Microsoft Fabric** to perform data analysis, build interactive dashboards, develop KPI reporting, automate recurring reporting workflows, and improve data quality.
 
